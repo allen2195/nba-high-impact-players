@@ -61,3 +61,7 @@ streamlit run app.py
 - 7 plots: count, histogram, box, violin, correlation heatmap, scatter, top 10 bar
 - SQL: three tables (`players`, `teams`, `categories`), JOINs between them, GROUP BY aggregations, HAVING, ORDER BY and LIMIT ranking
 - Streamlit dashboard with category and team filters, reading through a SQL JOIN
+
+## Streamlit Dashboard
+
+Live app: https://nba-high-impact-players.streamlit.app/
