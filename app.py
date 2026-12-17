@@ -67,7 +67,7 @@ if filtered.empty:
 col1, col2, col3 = st.columns(3)
 col1.metric("Players shown", len(filtered))
 col2.metric("High-impact players", int(filtered["high_impact"].sum()))
-col3.metric("Average Impact Score", round(filtered["impact_score"].mean(), 2))
+col3.metric("High Impact threshold", round(df["impact_score"].quantile(0.75), 2))
 
 st.subheader(f"Player Analysis (Showing {len(filtered)} players)")
 st.dataframe(filtered, use_container_width=True)
